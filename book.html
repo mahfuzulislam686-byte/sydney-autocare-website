@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sydney AutoCare — practical vehicle servicing, inspections and booking requests in Granville, NSW.">
+  <title>Book a Service | Sydney AutoCare</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="topbar"><div class="container topbar-inner"><span>Mon–Fri: 7:30am–5:30pm · Sat: 8am–1pm</span><span>02 8000 1234 · Granville, NSW</span></div></div>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html" aria-label="Sydney AutoCare home">Sydney <span>AutoCare</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+<nav class="nav-links" id="primary-navigation" aria-label="Main navigation"><a href="index.html" >Home</a><a href="services.html" >Services</a><a href="inspections.html" >Inspections</a><a href="offers.html" >Offers</a><a class="nav-cta" href="book.html" aria-current="page">Book a Service</a></nav>
+</div></header><main id="main"><section class="page-banner"><div class="container"><h1>Book a service</h1><p>Send a request and we will contact you to confirm a suitable time.</p></div></section>
+<section class="section section-soft"><div class="container form-layout"><div><h2>Let’s look after your car</h2><p>Complete the form below with your contact details and the service your vehicle needs.</p><ul class="tick-list"><li>12 Workshop Lane, Granville NSW 2142</li><li>02 8000 1234</li><li>service@sydneyautocare.example</li></ul></div>
+<form class="form-card" id="booking-form" novalidate>
+<div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+<div class="form-grid">
+<div class="field"><label for="full-name">Full name</label><input id="full-name" name="name" autocomplete="name" placeholder="Your name" required aria-describedby="name-error"><span class="error" id="name-error"></span></div>
+<div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="04xx xxx xxx" required aria-describedby="phone-error"><span class="error" id="phone-error"></span></div>
+<div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-error"><span class="error" id="email-error"></span></div>
+<div class="field"><label for="service">Service required</label><select id="service" name="service" required aria-describedby="service-error"><option value="">Select a service</option><option>Logbook servicing</option><option>Brake and tyre service</option><option>Engine diagnostics</option><option>Pink slip inspection</option><option>Pre-purchase inspection</option><option>Other</option></select><span class="error" id="service-error"></span></div>
+<div class="field field-full"><label for="details">Vehicle details or preferred date</label><textarea id="details" name="details" placeholder="For example: 2016 Toyota Corolla, preferred Friday morning" required aria-describedby="details-error"></textarea><span class="error" id="details-error"></span></div>
+<div class="field field-full"><button class="btn btn-blue" type="submit">Send booking request</button><span class="help-text">All fields are required.</span></div>
+</div></form></div></section></main><footer class="footer"><div class="container">
+<div class="footer-grid">
+<div><h2>Sydney AutoCare</h2><p>A sample business website created for bootcamp learning. Clear advice, quality repairs and practical service information.</p></div>
+<div><h3>Explore</h3><a href="services.html">Services</a><a href="inspections.html">Inspections</a><a href="offers.html">Offers</a><a href="book.html">Book a service</a></div>
+<div><h3>Contact</h3><p>12 Workshop Lane<br>Granville NSW 2142<br>02 8000 1234<br>service@sydneyautocare.example</p></div>
+</div><div class="footer-bottom">© 2026 Sydney AutoCare Mechanics · Demonstration website for educational use.</div>
+</div></footer>
+</body></html>
